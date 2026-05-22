@@ -1,0 +1,15 @@
+config:
+  gcp:project: hiremedev
+  gcp:region: europe-west1
+  hireme-infra:environment: production
+  hireme-infra:databaseUrl:
+    secure: AAABADXqARNlK1MEyweiSxiVZWReJYmLz48vXduUQnfffbx5oeH8+intpnsQE8JXRU4f65nEbTTZKIwmGsl8VILjR2n9aiLBfU2MApPFYtLPUPKlz+fQkRWNJXrkqF2nFLsnXjygdO299dJKoHEcYDF8eYRjcyZeCc/C+OBnp7UMCNcoPLlh5aPxAO2ZXjt7HElUo8TEIAbTn4ZB25Wx
+  hireme-infra:jwtSecret:
+    secure: AAABALfJtD3RHNQBcwjbXdiUibsE+JbtiPaMQPVvnPb9H/NkmVL5/2Rbwm29T2seHDdYbMMTjWIRWrYeRcLOD8uYn+548gZ2g6I5Bw==
+  hireme-infra:openaiApiKey:
+    secure: AAABAKNkopPo92LeV2QkWe4PJ1N0hPEKikZ9N/1TRiGst+f/cyT7C2kdLSDVuvd44MoDcocDYDiXdKy7u10Q/XEIGwucyRi5L9cZzy1J4Mrfi54l3f9fFeu5FLUDQR+aBW08txnJqGn3BSGGGGzx9fz8T6DCOepZRP3b/mdBggyeZiC3DNmzvHpyFLdtG9ykh6VOSTzypQv1SOokLGNQqtwa042CJFIn6eKtVxkyPQ5wsfnFdjH0Y6iyrX4NERnVjyu+UQ==
+  hireme-infra:cvParserApiKey:
+    secure: AAABAGmdjPVBlWfiNOT5pu9ZDl3aMz2NhTu2CK0QryLVDki6M2/ZWE50+CXg34zzHeVsFEsIjwmV8bzbPnMQq+4AWMfpgcvqA+zFviqX6enOvLTr+QMhR4QoMvCRMcCuccxB/nQeRm4QUyULRCvVYMIR+CC6fwBEOLY041dPEOnGY/ZX5PQ8TqCMOXXIDDGTG1cXZMfh6ZZfz7mclhU/Ks99fLDMQMvof+fDCV2smW73ItqsDq1vkovWD4QID47dxhsDdkPpa+rda/km2Q==
+  hireme-infra:gcsBucketName: hiremedev
+  hireme-infra:allowedOrigins: https://hireme-io.vercel.app
+  hireme-infra:cvParserApiUrl: https://api.edenai.run

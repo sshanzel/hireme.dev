@@ -1,0 +1,17 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="96" fill="#F6F0E3"/>
+  <path d="M0 0h512v512H0z" fill="url(#paper)"/>
+  <rect x="86" y="80" width="340" height="340" rx="58" fill="#073A5A"/>
+  <rect x="116" y="110" width="280" height="280" rx="38" fill="#083F63"/>
+  <path d="M168 166v180" stroke="#FAF4E8" stroke-width="38" stroke-linecap="round"/>
+  <path d="M344 166v180" stroke="#FAF4E8" stroke-width="38" stroke-linecap="round"/>
+  <path d="M178 256h156" stroke="#FAF4E8" stroke-width="38" stroke-linecap="round"/>
+  <path d="M334 110h62v62" stroke="#D17B42" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M338 170l58-60" stroke="#D17B42" stroke-width="24" stroke-linecap="round"/>
+  <rect x="116" y="392" width="204" height="24" rx="12" fill="#D17B42"/>
+  <defs>
+    <pattern id="paper" width="48" height="48" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="2.6" fill="#0F2638" fill-opacity=".08"/>
+    </pattern>
+  </defs>
+</svg>

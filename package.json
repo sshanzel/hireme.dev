@@ -1,0 +1,44 @@
+{
+  "name": "hireme.dev",
+  "version": "0.0.0",
+  "private": true,
+  "packageManager": "pnpm@10.32.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "api:dev": "PORT=4000 pnpm --filter @hireme/api dev",
+    "api:worker:dev": "PORT=8080 pnpm --filter @hireme/api dev:worker",
+    "db:down": "docker compose down",
+    "db:generate": "pnpm --filter @hireme/api db:generate",
+    "db:migrate": "pnpm --filter @hireme/api db:migrate",
+    "db:up": "docker compose up -d postgres",
+    "dev": "tilt up",
+    "dev:check": "node scripts/dev-env.mjs check-tools",
+    "dev:down": "tilt down",
+    "dev:env": "node scripts/dev-env.mjs sync-env",
+    "format": "prettier --no-cache --write \"apps/**/*.{ts,tsx,mjs,css,html}\" \"infra/**/*.ts\" \"packages/**/*.ts\" \"scripts/**/*.mjs\"",
+    "format:check": "prettier --no-cache --check \"apps/**/*.{ts,tsx,mjs,css,html}\" \"infra/**/*.ts\" \"packages/**/*.ts\" \"scripts/**/*.mjs\"",
+    "infra:destroy": "pnpm --filter hireme-infra destroy",
+    "infra:preview": "pnpm --filter hireme-infra preview",
+    "infra:up": "pnpm --filter hireme-infra up",
+    "web:dev": "pnpm --filter @hireme/web dev"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.15",
+    "eslint-config-prettier": "^10.1.8",
+    "prettier": "^3.8.1",
+    "typescript": "^5.9.3"
+  },
+  "pnpm": {
+    "overrides": {
+      "@types/node": "22.19.15"
+    },
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "protobufjs",
+      "sharp",
+      "unrs-resolver"
+    ]
+  }
+}
